@@ -5,6 +5,8 @@
 A fine-tuned text classifier that evaluates discourse quality in r/nba posts. Given a post or comment, the model predicts whether it is a structured **analysis**, a bold unsupported **hot_take**, or an immediate emotional **reaction**.
 
 ---
+## Demo Video
+[Watch the demo](https://www.loom.com/share/92c570d3269c4640b46983814df57783)
 
 ## Community Choice
 
